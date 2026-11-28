@@ -3,8 +3,8 @@ import mysql.connector
 MYSQL_CONFIG = {
     "host": "localhost",
     "user": "root",
-    "password": "ksu40600",  # Kendi MySQL şifreniz
-    "database": "entegrator_db",
+    "password": "********",  # Kendi MySQL şifreniz
+    "database": "********",
     "port": 3306,
     "charset": "utf8mb4",
     "use_pure": True,
